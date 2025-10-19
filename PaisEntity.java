@@ -1,0 +1,20 @@
+package com.asys.geografia.persistencia.entidades;
+
+
+import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Entity
+@Table(name = "pais")
+@Getter
+@Setter@NoArgsConstructor
+public class PaisEntity {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "id pais")
+    private long id;
+
+    private String nombre;
+}
